@@ -1,0 +1,49 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background-color: #fffdf8; 
+  border-bottom: 2px solid #e2d8c3; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+
+.navbar-marka { 
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #4b3f2f;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+.navbar-marka:hover {
+  color: #8b5e34;
+}
+
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+
+.navbar-auth a {
+  text-decoration: none;
+  color: #4b3f2f;
+  font-weight: 500;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+
+.nav-links:hover {
+  background-color: #e0f0ff;
+  color: #0056b3;
+}
