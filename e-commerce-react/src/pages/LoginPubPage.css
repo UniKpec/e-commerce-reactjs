@@ -1,0 +1,79 @@
+/* Genel Sayfa Kapsayıcısı */
+.login-container {
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    text-align: center;
+}
+
+/* Başlık */
+.login-container h2 {
+    font-size: 2em;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Form stilleri */
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Tüm Input Alanları */
+.login-container input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    box-sizing: border-box; /* Padding'in genişliği etkilemesini engeller */
+}
+
+/* Input'lara odaklanma efekti */
+.login-container input:focus {
+    border-color: #b8860b;
+    box-shadow: 0 0 8px rgba(184, 134, 11, 0.2);
+    outline: none; /* Varsayılan odaklama çizgisini kaldırır */
+}
+
+/* Buton Stili */
+.login-container button {
+    width: 100%;
+    padding: 15px;
+    background-color: #b8860b;
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Butonun üzerine gelme efekti */
+.login-container button:hover {
+    background-color: #a0780a;
+}
+
+/* Hata Mesajı Stili */
+.error-message {
+    color: #d9534f;
+    font-size: 0.9em;
+    margin-top: 20px;
+}
+
+/* Responsive tasarım için küçük ekranlarda düzenleme */
+@media (max-width: 768px) {
+    .login-container {
+        margin: 20px;
+        padding: 20px;
+    }
+}

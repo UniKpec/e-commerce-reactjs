@@ -47,3 +47,33 @@
   background-color: #e0f0ff;
   color: #0056b3;
 }
+
+/* Logout butonu için temel stil */
+.logout-btn {
+  background-color: #f44336; /* Kırmızı renk, dikkat çekmek için */
+  color: white; /* Beyaz yazı rengi */
+  border: none;
+  padding: 10px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 0px 10px;
+  cursor: pointer;
+  border-radius: 8px; /* Yuvarlak köşeler */
+  transition: all 0.3s ease; /* Yumuşak geçiş efekti */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.logout-btn:hover {
+  background-color: #d32f2f; 
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.logout-btn:active {
+  background-color: #b71c1c; /* Tıklandığında daha da koyu kırmızı */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+}

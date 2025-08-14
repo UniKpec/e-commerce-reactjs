@@ -14,22 +14,25 @@ const Navbar = () => {
     const renderGuestClient = () => (
         <>
             <Link to="/ne-okusam" className="nav-links">Bugün Ne Okusam</Link>
+            <Link to="/musteri-kayit" className="nav-links">Müşteri Kayıt</Link>
             <Link to="/musteri-giris" className="nav-links">Müşteri Giriş</Link>
+            <Link to="/bayi-kayit" className="nav-links">Bayi Kayıt</Link>
             <Link to="/bayi-giris" className="nav-links">Bayi Girişi</Link>
         </>
     );
 
     const renderCustomerClient = () => (
         <>
+            <Link to="/ne-okusam" className="nav-links">Bugün Ne Okusam</Link>
             <Link to="/musteri_sepet" className="nav-links">Sepetim</Link>
-            <button onClick={logout} className="nav-links">Çıkış yap</button>
+            <button onClick={logout} className="logout-btn">Çıkış yap</button>
         </>
     );
 
     const renderSellerClient = () => (
         <>
             <Link to="/kitap_ekle" className="nav-links">Kitap ekle</Link>
-            <button onClick={logout} className="nav-links">Çıkış yap</button>
+            <button onClick={logout} className="logout-btn">Çıkış yap</button>
         </>
     );
 

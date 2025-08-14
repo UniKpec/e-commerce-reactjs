@@ -7,7 +7,8 @@ export const AuthProvider = ({children}) => {
     const [userType,setUserType] = useState(null);
 
     
-    useEffect(()=>{ 
+    useEffect(()=>{
+        const access = localStorage.getItem('access')
         const token = localStorage.getItem('token')
         const type = localStorage.getItem('userType');
         if(token&&type){
@@ -19,19 +20,21 @@ export const AuthProvider = ({children}) => {
     const authContextValue = {
         isAuthenticated,
         userType,
-        login: (token, type) =>{
-            setIsAuthenticated(true)
+        login: (accessToken, refreshToken, type) => {
+            setIsAuthenticated(true);
             setUserType(type);
-            localStorage.setItem('token',token)
-            localStorage.setItemItem('userType',userType)
+            localStorage.setItem('access_token', accessToken);
+            localStorage.setItem('refresh_token', refreshToken);
+            localStorage.setItem('user_type', type);
         },
         logout: () => {
-            setIsAuthenticated(false),
-            userType(null)
-            localStorage.removeItem('token')
-            localStorage.removeItem('userType')
+            setIsAuthenticated(false);
+            setUserType(null); // Doğru kullanım setUserType(null)
+            localStorage.removeItem('access_token');
+            localStorage.removeItem('refresh_token');
+            localStorage.removeItem('user_type');
         }
-    }
+    };
     return (
         <AuthContext.Provider value={authContextValue}>
             {children}

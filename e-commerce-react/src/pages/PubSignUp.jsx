@@ -1,7 +1,6 @@
 import React,{ useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios  from "axios";
-import Swal from 'sweetalert2';
 import './SignupPage.css'
 
 const SignupPagePub = () => {
@@ -29,13 +28,8 @@ const SignupPagePub = () => {
         try{
             const response = await axios.post("http://127.0.0.1:8000/api/yayinci/kayit/",formData)
             console.log(response.data)
-            Swal.fire({
-                titleText:"ORTAK OLDUK",
-                icon:"success",
-                text: `Giriş yapmak için kullanılacak kod(unutmayın.): ${response.data.yayincikodu}`,
-                draggable: true
-            })
-            navigate('/')
+            alert(`Giriş yapmak için kullanılacak kod(unutmayın.): ${response.data.yayincikodu}`)
+            navigate('/kitap_ekle')
         }
             
         catch(err){
