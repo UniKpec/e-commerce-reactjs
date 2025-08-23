@@ -29,7 +29,7 @@ const SignupPagePub = () => {
             const response = await axios.post("http://127.0.0.1:8000/api/yayinci/kayit/",formData)
             console.log(response.data)
             alert(`Giriş yapmak için kullanılacak kod(unutmayın.): ${response.data.yayincikodu}`)
-            navigate('/kitap_ekle')
+            navigate('/bayi-giris')
         }
             
         catch(err){

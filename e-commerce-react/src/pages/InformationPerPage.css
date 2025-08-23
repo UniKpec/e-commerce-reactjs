@@ -1,0 +1,133 @@
+/* Ana Kapsayıcı */
+.profile-form-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+}
+
+/* Başlık */
+.page-title {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.divider {
+  border: 0;
+  height: 2px;
+  background: #3498db;
+  background-image: linear-gradient(to right, #3498db, #2c3e50, #3498db);
+  margin: 20px 0 40px 0;
+}
+
+/* Form Bölümleri ve Başlıklar */
+.form-section {
+  background-color: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  border: 1px solid #e0e0e0;
+}
+
+.form-section h2 {
+  font-size: 1.5rem;
+  color: #34495e;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Form Grupları */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box; /* Padding'in genişliğe dahil olmasını sağlar */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+  outline: none;
+}
+
+.form-group textarea {
+  resize: vertical; /* Yalnızca dikey olarak yeniden boyutlandırmaya izin verir */
+  min-height: 100px;
+}
+
+/* Kaydet Butonu */
+.submit-button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #2ecc71; /* Canlı yeşil */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-button:hover {
+  background-color: #27ae60;
+  transform: translateY(-2px);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}
+
+/* Mesajlar */
+.loading-message, .error-message, .status-message {
+  text-align: center;
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.loading-message {
+  background-color: #f0f8ff;
+  color: #3498db;
+}
+
+.error-message {
+  background-color: #fdd;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+.status-message {
+  background-color: #eaf7e3;
+  color: #27ae60;
+}

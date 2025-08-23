@@ -1,12 +1,18 @@
 
-import { useContext } from "react";
-import { Link, useLocation } from 'react-router-dom';
+import { useContext,  } from "react";
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { AuthContext } from "../context/AuthContext";
 import './Navbar.css';
 
 const Navbar = () => {
     const { isAuthenticated, userType, logout } = useContext(AuthContext);
     const location = useLocation();
+    const navigate = useNavigate();
+
+    const handleLogout = () =>{
+        logout();
+        navigate('/')
+    }
 
 
     const isAuthPage = location.pathname === '/musteri-giris' || location.pathname === '/bayi-giris';
@@ -25,14 +31,16 @@ const Navbar = () => {
         <>
             <Link to="/ne-okusam" className="nav-links">Bugün Ne Okusam</Link>
             <Link to="/musteri_sepet" className="nav-links">Sepetim</Link>
-            <button onClick={logout} className="logout-btn">Çıkış yap</button>
+            <Link to="/musteri_bilgileri" className="nav-links">Bilgilerim</Link>
+            <Link to="/musteri_siparisleri" className="nav-links">Siparişlerim</Link>
+            <button onClick={handleLogout} className="logout-btn">Çıkış yap</button>
         </>
     );
 
     const renderSellerClient = () => (
         <>
             <Link to="/kitap_ekle" className="nav-links">Kitap ekle</Link>
-            <button onClick={logout} className="logout-btn">Çıkış yap</button>
+            <button onClick={handleLogout} className="logout-btn" >Çıkış yap</button>
         </>
     );
 

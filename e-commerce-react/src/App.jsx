@@ -9,6 +9,10 @@ import LoginPubPage from './pages/LoginPubPage'
 import LoginClientPage from './pages/LogınClientPage'
 import BookDetail from './pages/BookDetail'
 import GeminiApiPage from './pages/GeminiApiPage'
+import CartListPage from './pages/CartListPage'
+import InformationPerPage from './pages/InformationPerPage'
+import OrderPage from './pages/OrderPage'
+import OrderDetailPage from './pages/OrderDetailPage'
 function App() {
 
   return (
@@ -23,6 +27,10 @@ function App() {
         <Route path='/bayi-giris' element={<LoginPubPage />}></Route>
         <Route path="/kitap_ekle" element={<AddBookPub />}></Route>
         <Route path='/kitaplar/:id' element={<BookDetail />}></Route>
+        <Route path='/musteri_sepet' element={<CartListPage />}></Route>
+        <Route path='/musteri_bilgileri' element={<InformationPerPage />}></Route>
+        <Route path='/musteri_siparisleri' element={<OrderPage />}></Route>
+        <Route path='/musteri_siparisleri/:siparis_id' element={<OrderDetailPage />} ></Route>
       </Routes>
     </Router>
   )

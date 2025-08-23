@@ -1,6 +1,8 @@
 import axios from "axios";
-import { useState } from "react";
+import { useState,useContext } from "react";
 import { useNavigate } from "react-router-dom";
+import { AuthContext } from "../context/AuthContext";
+
 import './AddBookPub.css'
 
 
@@ -21,6 +23,8 @@ const AddBookPub = ()=> {
 
     const [errors,setErrors] = useState({})
     const navigate = useNavigate()
+    const isAuthenticated = useContext(AuthContext)
+
 
     const kitapTuruSecenekleri = [
         "Roman", "Hikaye", "Deneme", "Şiir", "Bilim", "Çizgi roman", "Ekonomi", "Felsefe"
@@ -59,6 +63,11 @@ const AddBookPub = ()=> {
                     data.append(key, formData[key])
                 }
             }
+        }
+        if(!isAuthenticated){
+            setErrors('Lütfen Giriş yapınız')
+            setFormData({})
+            return;
         }
         try{
             const config = {

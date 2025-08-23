@@ -39,7 +39,7 @@ const BookDetail = () => {
                 const accessToken = localStorage.getItem("access_token");
                 if(!accessToken){
                     alert("Oturum süreciniz dolmuştur. Tekrar giriş yapınız.");
-                    navigate("/musteri-giris")
+                    navigate("/musteri-kayit")
                     return;
                 }
 
@@ -60,14 +60,14 @@ const BookDetail = () => {
                 console.error("Sepete eklerken hata oluştu:", err.response?.data || err.message);
                 if (err.response?.status === 401) {
                     alert("Oturum süreniz dolmuş, lütfen tekrar giriş yapın.");
-                    navigate('/login');
+                    navigate('/musteri-kayit');
                 } else {
                     alert("Sepete eklerken bir hata oluştu. Lütfen tekrar deneyin.");
                 }
             }
         }else{
             alert("Sepete ürün eklemek için giriş yapmanız lazım.");
-            navigate("/musteri-giris")
+            navigate("/musteri-kayit")
         }
     }
     
@@ -95,9 +95,10 @@ const BookDetail = () => {
                 <p className="description">{kitap.kitap_acıklması}</p>
                 <div className="book-meta">
                     <span><b>Tür:</b> {kitap.kitap_turu}</span>
-                    <span><b>Yayınlanma Yılı:</b> {kitap.yayınlama_yılı}</span>
+                    <span><b>Yayınlanma Yılı:</b> {new Date(kitap.yayınlama_yılı).toLocaleDateString()}</span>
                     <span><b>Sayfa Sayısı:</b> {kitap.sayfa_sayısı}</span>
                     <span><b>Yayıncı:</b> {kitap.yayinci}</span>
+                    <span><b>Stok:</b> {kitap.stok_adedi}</span>
                 </div>
                 <div className="price-and-action">
                     <span className="price">{kitap.kitap_fiyat} TL</span>
